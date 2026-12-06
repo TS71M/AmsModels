@@ -23,6 +23,9 @@ public class ApplicationPlanProductSnapshot
     [MaxLength(120)]
     public string ProductTypeName { get; set; } = "";
 
+    public ProductPhysicalForm PhysicalForm { get; set; }
+    public ProductApplicationMethod ApplicationMethod { get; set; }
+
     public FertilizerApplicationRateUnit? RateUnit { get; set; }
 
     [MaxLength(40)]
@@ -45,6 +48,7 @@ public class ApplicationPlanProductSnapshot
     public decimal InventoryQuantitySnapshot { get; set; }
 
     public bool IsAvailable { get; set; } = true;
+    public bool SelectedForPlanning { get; set; }
 
     public required ApplicationPlanRevision ApplicationPlanRevision { get; set; }
     public virtual ICollection<ApplicationPlanProductNutrientSnapshot> Nutrients { get; set; } = [];

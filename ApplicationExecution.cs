@@ -80,6 +80,9 @@ public class ApplicationExecution
 
     public Lib.Planning.FertilizerProductQuantityUnit? ActualProductQuantityUnit { get; set; }
 
+    // Null preserves the unknown measurement basis of older records.
+    public bool? DoseRecordedAsTotal { get; set; }
+
     [Precision(12, 2)]
     public decimal ActualCost { get; set; }
 

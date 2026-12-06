@@ -16,6 +16,7 @@ public partial class Ibu
     [Required]
     public string BusinessUnitName { get; set; } = "";
     public IbuStatus Status { get; set; } = IbuStatus.Active;
+    public bool ShowFertilizerPlannerPrices { get; set; }
     public WorkspaceKinds.WorkspaceKind WorkspaceKind { get; set; } = WorkspaceKinds.WorkspaceKind.MultiSite;
     public int? FieldTypeId { get; set; }
     public int? PrimaryFieldId { get; set; }

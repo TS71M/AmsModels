@@ -43,6 +43,13 @@ public class AnnualApplicationPlan
     [MaxLength(TreatmentLinksCapacity)]
     public string? TreatmentLinksJson { get; set; }
 
+    // Provenance for a mid-season transition. Historical applications remain
+    // in the execution ledger under their original plan.
+    public DateOnly? SwitchDate { get; set; }
+    public int? SwitchFromPlanId { get; set; }
+    public int? SwitchFromRevisionId { get; set; }
+    public int? SwitchSourceRevisionId { get; set; }
+
     public DateTime CreatedAtUtc { get; set; } = DateTime.UtcNow;
     public DateTime? UpdatedAtUtc { get; set; }
 

@@ -17,6 +17,8 @@ public partial class Product
     public string ProNam { get; set; } = "";
     public int AccountId { get; set; }
     public int? ProductTypeId { get; set; }
+    public Lib.Planning.ProductPhysicalForm PhysicalForm { get; set; }
+    public Lib.Planning.ProductApplicationMethod ApplicationMethod { get; set; }
     public decimal Rate { get; set; } = 0;
     public decimal RecRat { get; set; }
 
