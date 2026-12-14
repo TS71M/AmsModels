@@ -28,6 +28,5 @@ public class ApplicationPlanZone
 
     public required ApplicationPlanRevision ApplicationPlanRevision { get; set; }
     public virtual ICollection<ApplicationPlanZoneArea> Areas { get; set; } = [];
-    public virtual ICollection<ApplicationPlanZoneNutrientTarget> NutrientTargets { get; set; } = [];
     public virtual ICollection<ApplicationPlanZoneProduct> Products { get; set; } = [];
 }

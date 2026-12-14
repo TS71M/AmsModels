@@ -33,8 +33,6 @@ public class AnnualApplicationPlan
     [MaxLength(4000)]
     public string StrategySummary { get; set; } = "";
 
-    [MaxLength(4000)]
-    public string NutrientTargetsJson { get; set; } = "";
 
     [MaxLength(4000)]
     public string ProductAllocationsJson { get; set; } = "";
